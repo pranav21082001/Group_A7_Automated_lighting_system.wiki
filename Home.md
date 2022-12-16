@@ -26,7 +26,7 @@
 |12.|how long should the light has to be on even after the door is closed?|a particular time has to be set based the place of installation|o
 |13.|In how much space the device has to be fitted?|it should fit with in the door  and must be compact and should not be visible to outers|o
 |14.| do you want it to be water resistant?| yes it should be water resistant|f
-|15. do u need it be operated during day or night?|both the time it has to work| f
+|15.|do u need it be operated during day or night?|both the time it has to work| f
 
 ## 1.2 Basic Survey and Requirements.
 
