@@ -38,6 +38,9 @@
 | -- | -- | -- |
 |1.|automated sensor based light| it should be semi automatic|
 |2.|weight|it should be light weight|
+|3.|size|it should be compact and small|
+|4.|cost|must be with in budget|
+|5.|design| should be good looking and easily understandable |
  
 
 ## 1.3 Identifying Client's Objectives.
