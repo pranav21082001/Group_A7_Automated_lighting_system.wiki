@@ -53,6 +53,10 @@
 
 | Sl.No | Objectives |
 | -- | -- |
+|1.| hall,bedroom,bathroom,kitchen,etc......|
+|2.|motion , sound and voice sensor|
+|3.|automatic and manually operated and has to vary the function according to requirement| 
+|4.|must be water resistant |
 
 
 ### Problem Definition Version 1.1 :- ###
@@ -68,6 +72,8 @@
 
 | Sl.No | Constraints |
 | -- | -- |
+|1.| budget must be around 10,000 INR for project and 1,000 INR for prototype|
+|2.| prototype has to be completed by 4 months| 
 
 ### Problem Definition Version 1.2 :- ###
 >__
@@ -82,6 +88,10 @@
 
 | Sl.No | Functions |
 | -- | -- |
+|1.| it should be a automatic lighting machine, and manually control able lighting system|
+|2.| light has to get on when door gets opened and get off when door is closed|
+|3.| It has to work both day and night |
+|4,|it has to adjust the light frequency based on the required condition|
 
 
 ### Problem Definition Version 1.3 :- ###
