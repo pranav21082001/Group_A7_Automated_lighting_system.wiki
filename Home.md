@@ -12,21 +12,17 @@
 
 |Sl.No | Questions | Answer | Objective/Function/Constraint|
 | ----- | ------ | -- | -- |
-|1.|which type of lighting system is required?| It must be a automated lighting system based on the open and closing of room door|f
-|2.|where do you wanna fit the light?| based on the requirement, door  hall, kitchen, parking lot, bedroom, bathroom, etc......|o
-|3.|how do want it work?| the light has to get on automatically when door is opened and get off when door gets closed, and also include the manual control system| o
-|4.|which colour light you need to have?|red, blue white, golden...etc based on circumstances| co
-|5.|where and all do u wanna have this system installed?|hall, kitchen, parking lot, bedroom, bathroom, etc......|co
-|6.|what should be the time delay action and the reaction time?|the time delay of light must be based on the place where it is used for|o
-|7.|what sort of sensor do you want to have?| motion , sound and voice sensor hast to be involved|o
-|8.|what should be the budget of the project|INR10,000 is for the project and INR 4,000 for prototype|co
-|9.|what should be the shape and size of the light?| shape of  the bulb has to be based on installation area|o
-|10.|what is the time duration do you need the prototype?|within 4 months|c
-|11.|what should be the brightness of bulb in watt?| based the usage the brightness has to be decided|o
-|12.|how long should the light has to be on even after the door is closed?|a particular time has to be set based the place of installation|o
-|13.|In how much space the device has to be fitted?|it should fit with in the door  and must be compact and should not be visible to outers|o
-|14.| do you want it to be water resistant?| yes it should be water resistant|f
-|15.|do u need it be operated during day or night?|both the time it has to work| f
+|1.|which type of lighting system is required?| It must be a automated lighting system based on the open and closing of room door| Objective 
+|2.|where do you wanna fit the light?| parking lot, storage houses, etc......|Objective 
+|3.|how do want it work?| the light has to get on automatically when door is opened and get off when door gets closed,| Objective 
+|4.|which colour light you need to have?|red, blue white, golden...etc based on circumstances| Objective 
+|5.|where and all do u wanna have this system installed?| parking lot, storage houses  etc......|objective 
+|7.|what sort of sensor do you want to have?| motion , sound and voice sensor hast to be involved| objective 
+|8.|what should be the budget of the project|INR10,000 is for the project and INR 3,500  for prototype| constraint
+|10.|what is the time duration do you need the prototype?|within 4 months| constraint
+|11.|what should be the power of bulb in watt?| based the usage the watthas to be decided| objective 
+|13.|In how much space the device has to be fitted?|it should fit with in the door  and must be compact and should not be visible to outers(prototype its approx.. 50sq.ft)| constraint
+|15.|do u need it be operated during day or night?|both the time it has to work| function
 
 ## 1.2 Basic Survey and Requirements.
 
