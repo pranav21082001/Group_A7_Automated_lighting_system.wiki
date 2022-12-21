@@ -32,15 +32,15 @@
 
 | Sl.No | Observation from Surveys | Requirements |
 | -- | -- | -- |
-|1.|automated sensor based light| it should be semi automatic|
+|1.|automated sensor based light| it should be automatic|
 |2.|weight|it should be light weight|
 |3.|size|it should be compact and small|
 |4.|cost|must be with in budget|
 |5.|design| should be good looking and easily understandable |
  
 
-## 1.3 Identifying Client's Objectives.
-
+## 1.3 Identifying Client's Objectives .
+T
 **Step 1: Prepare a list of design objectives.**
 
 
@@ -56,7 +56,8 @@
 
 
 ### Problem Definition Version 1.1 :- ###
->_Design a Semi-Automatic Smart Trolley System, which is able to take a count of Items Present in a Cart and Print Total Bill Amount , It should be Handy to Use (user-friendly)._
+>_The automatic lighting system must consist  of the sensors, user friendly, and light weight, easy to use and must be budget friendly, and it should work automaticaly when door automatically open and close_
+ 
 
 ## 1.4 Identify Constraints.
 
@@ -72,7 +73,7 @@
 |2.| prototype has to be completed by 4 months| 
 
 ### Problem Definition Version 1.2 :- ###
->__
+>__the automatic lighting system which consists of sensors it should be under 3000INR adn most be under area of 50sqft for prototype and it should be user friendly, easy to understand, and easily fitted_   
 
 ## 1.5 Establish Functions. ##
 
@@ -91,4 +92,4 @@
 
 
 ### Problem Definition Version 1.3 :- ###
->__
+>_the automatic lighting system can used at parking lot and storage houses and it should consists of the sensors, and light should on when door is opened  and automatically get off when door is closed, it should be user friendly, it should be under budget ie.. 3000INR , it should fit under a less area, it has to adjust the light frequency by its self, it should work both day and night time,the power of the bulb must be set on the requirement_  
