@@ -17,12 +17,12 @@
 |3.|how do want it work?| the light has to get on automatically when door is opened and get off when door gets closed,| Objective 
 |4.|which colour light you need to have?|red, blue white, golden...etc based on circumstances| Objective 
 |5.|where and all do u wanna have this system installed?| parking lot, storage houses  etc......|objective 
-|7.|what sort of sensor do you want to have?| motion , sound and voice sensor hast to be involved| objective 
-|8.|what should be the budget of the project|INR10,000 is for the project and INR 3,500  for prototype| constraint
-|10.|what is the time duration do you need the prototype?|within 4 months| constraint
-|11.|what should be the power of bulb in watt?| based the usage the watthas to be decided| objective 
-|13.|In how much space the device has to be fitted?|it should fit with in the door  and must be compact and should not be visible to outers(prototype its approx.. 50sq.ft)| constraint
-|15.|do u need it be operated during day or night?|both the time it has to work| function
+|6.|what sort of sensor do you want to have?| motion , sound and voice sensor hast to be involved| objective 
+|7.|what should be the budget of the project|INR10,000 is for the project and INR 3,500  for prototype| constraint
+|8.|what is the time duration do you need the prototype?|within 4 months| constraint
+|9.|what should be the power of bulb in watt?| based the usage the watthas to be decided| objective 
+|10.|In how much space the device has to be fitted?|it should fit with in the door  and must be compact and should not be visible to outers(prototype its approx.. 50sq.ft)| constraint
+|11.|do u need it be operated during day or night?|both the time it has to work| function
 
 ## 1.2 Basic Survey and Requirements.
 
