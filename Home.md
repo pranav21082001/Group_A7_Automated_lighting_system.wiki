@@ -106,7 +106,6 @@ T
 
 |SL.No|function|
 |----|-----|
-
 |1.|automatic open and closing door system|
 |2.|it has to work both day and night|
 |3.|it has to adjust the range of the sensor based the requirement |
