@@ -115,8 +115,9 @@ T
 
 ## 2.2 Function tree
 
+![Screenshot (1)](https://user-images.githubusercontent.com/120021998/209477872-4e8596fe-a61b-487f-8b79-6b08db278e97.png)
 
-[ak.pdf](https://github.com/pranav21082001/Group_A7_Automated_lighting_system/files/10300437/ak.pdf)
+
 
 ## 2.3 Functional Clustering
 
@@ -129,12 +130,16 @@ T
 
 ![21b1b0d5-b2f9-47d5-93f8-b7ec8bb31f93](https://user-images.githubusercontent.com/120021998/209477609-62d4a144-542a-4194-83f6-396cd6b28674.jpg)
 
+
+In the above concept we are making an automatic door open and close system. Here we are using the servo motor which is connected to the door were it helps to open door and close automatically.we are using ir sensor which is used as motion sensor which gives indication to open and close door ,and we are also using aurdino which is use to upload  coding to the physical board and ir sensor and servo motor both are connected to the aurdino board. aurdino board is connected to bread board.
+
 ### concept 2
 
 
 
 ![ff148f93-fe07-4fc2-b8c1-e24f957fb6e2](https://user-images.githubusercontent.com/120021998/209477632-153970c6-6320-4736-9ff3-532da1403a80.jpg)
 
+In the above diagram we have done a automatic door open and close system, Here we have used PIR sensor which is used for opening and closing of door which is connected to breadboard along with two servo motors and the arduino which is used to upload coding.
 
 ### concept 4
 
