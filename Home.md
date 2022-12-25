@@ -95,3 +95,7 @@ T
 
 ### Problem Definition Version 1.3 :- ###
 >_The automatic door open and close system must be user  friendly the door has to  open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside, it should include ir sensor of range 20 m and must be under 3,500 INR and completed by 4 months and it should work both day and night range of the ir sensor or motion sensor has to be adjusted based on the area requirement _
+
+
+
+# 2. Conceptual Design and Product Architecture
