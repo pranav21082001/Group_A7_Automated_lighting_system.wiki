@@ -1,7 +1,7 @@
 # 1. PROBLEM DEFINATION.
 
 ## **Need Statement :**
->_Automated lighting system for home,hotels and resorts which should be user friendly._
+>_Automated sensor based door open and close system for home and parking lot which should be user friendly._
 
 ## 1.1 Question And Answers.
 
@@ -12,15 +12,15 @@
 
 |Sl.No | Questions | Answer | Objective/Function/Constraint|
 | ----- | ------ | -- | -- |
-|1.|which type of lighting system is required?| It must be a automated lighting system based on the open and closing of room door| Objective 
-|2.|where do you wanna fit the light?| parking lot, storage houses, etc......|Objective 
-|3.|how do want it work?| the light has to get on automatically when door is opened and get off when door gets closed,| Objective 
-|4.|which colour light you need to have?|red, blue white, golden...etc based on circumstances| Objective 
-|5.|where and all do u wanna have this system installed?| parking lot, storage houses  etc......|objective 
-|6.|what sort of sensor do you want to have?| motion , sound and voice sensor hast to be involved| objective 
+|1.|which type of door system is required?|automatic sensor based self opening and closing door | Objective 
+|2.|where do you want to fix it ?| parking lot, home door, etc......|Objective 
+|3.|how do want it work?| the door has to  open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside | Objective 
+|4.|what what will be the distance of range has too set to open and close door?|range must be of atleast 20m | constraint
+|5.|where and all do u wanna have this system installed?| parking lot, door of houses  etc......|objective 
+|6.|what sort of sensor do you want to have?| motion , IR  has to be involved| objective 
 |7.|what should be the budget of the project|INR10,000 is for the project and INR 3,500  for prototype| constraint
 |8.|what is the time duration do you need the prototype?|within 4 months| constraint
-|9.|what should be the power of bulb in watt?| based the usage the watthas to be decided| objective 
+|9.|what extra do u want to be included?| smart lock and automatic lighting system| objective 
 |10.|In how much space the device has to be fitted?|it should fit with in the door  and must be compact and should not be visible to outers(prototype its approx.. 50sq.ft)| constraint
 |11.|do u need it be operated during day or night?|both the time it has to work| function
 
@@ -32,7 +32,7 @@
 
 | Sl.No | Observation from Surveys | Requirements |
 | -- | -- | -- |
-|1.|automated sensor based light| it should be automatic|
+|1.|automated sensor based door| it should be automatic|
 |2.|weight|it should be light weight|
 |3.|size|it should be compact and small|
 |4.|cost|must be with in budget|
@@ -49,14 +49,14 @@ T
 
 | Sl.No | Objectives |
 | -- | -- |
-|1.| hall,bedroom,bathroom,kitchen,etc......|
-|2.|motion , sound and voice sensor|
+|1.| used in door of houses and parking lot,etc......|
+|2.|motion and ir sensor|
 |3.|automatic and manually operated and has to vary the function according to requirement| 
-|4.|must be water resistant |
+
 
 
 ### Problem Definition Version 1.1 :- ###
->_The automatic lighting system must consist  of the sensors, user friendly, and light weight, easy to use and must be budget friendly, and it should work automaticaly when door automatically open and close_
+>_The automatic door open and close system must be user  friendly the door has to  open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside_
  
 
 ## 1.4 Identify Constraints.
@@ -71,9 +71,11 @@ T
 | -- | -- |
 |1.| budget must be around 10,000 INR for project and 1,000 INR for prototype|
 |2.| prototype has to be completed by 4 months| 
+|3.| range of the sensor must be around 20m|
 
 ### Problem Definition Version 1.2 :- ###
->__the automatic lighting system which consists of sensors it should be under 3000INR adn most be under area of 50sqft for prototype and it should be user friendly, easy to understand, and easily fitted_   
+>_The automatic door open and close system must be user  friendly the door has to  open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside, it should include ir sensor of range 20 m and must be under 3,500 INR and completed by 4 months _
+ 
 
 ## 1.5 Establish Functions. ##
 
@@ -85,11 +87,11 @@ T
 
 | Sl.No | Functions |
 | -- | -- |
-|1.| it should be a automatic lighting machine, and manually control able lighting system|
-|2.| light has to get on when door gets opened and get off when door is closed|
+|1.| it should be a automatic door opem and close system, and manually control able door system|
+|2.| the door has to  open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside |
 |3.| It has to work both day and night |
-|4,|it has to adjust the light frequency based on the required condition|
+|4,|it has to adjust the range  frequency based on the required condition|
 
 
 ### Problem Definition Version 1.3 :- ###
->_the automatic lighting system can used at parking lot and storage houses and it should consists of the sensors, and light should on when door is opened  and automatically get off when door is closed, it should be user friendly, it should be under budget ie.. 3000INR , it should fit under a less area, it has to adjust the light frequency by its self, it should work both day and night time,the power of the bulb must be set on the requirement_  
+>_The automatic door open and close system must be user  friendly the door has to  open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside, it should include ir sensor of range 20 m and must be under 3,500 INR and completed by 4 months and it should work both day and night range of the ir sensor or motion sensor has to be adjusted based on the area requirement _
