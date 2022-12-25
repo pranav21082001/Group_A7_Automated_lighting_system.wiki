@@ -1,4 +1,4 @@
-# 1. PROBLEM DEFINATION.
+## # 1. PROBLEM DEFINATION.
 
 ## **Need Statement :**
 >_Automated sensor based door open and close system for home and parking lot which should be user friendly._
@@ -113,4 +113,35 @@ T
 |5.|door has to be opened when object reaches the certain distance and get near the door  close when it moves away from the door|
 
 
+## 2.2 Function tree
 
+
+[ak.pdf](https://github.com/pranav21082001/Group_A7_Automated_lighting_system/files/10300437/ak.pdf)
+
+## 2.3 Functional Clustering
+
+## 2.4 Establishing Means –Morphological Chart
+
+## 2.5 Concept Generation
+
+### concept 1
+
+
+![21b1b0d5-b2f9-47d5-93f8-b7ec8bb31f93](https://user-images.githubusercontent.com/120021998/209477609-62d4a144-542a-4194-83f6-396cd6b28674.jpg)
+
+### concept 2
+
+
+
+![ff148f93-fe07-4fc2-b8c1-e24f957fb6e2](https://user-images.githubusercontent.com/120021998/209477632-153970c6-6320-4736-9ff3-532da1403a80.jpg)
+
+
+### concept 4
+
+![be08e824-2b19-4fec-ad3b-ef7a7759d72f](https://user-images.githubusercontent.com/120021998/209477683-ccb010ef-cbc2-4edf-b107-ffc775080a80.jpg)
+
+
+### concept 4
+
+
+![541d4b66-dae5-4a2f-b1a2-01c72f0a62ea](https://user-images.githubusercontent.com/120021998/209477702-00d80656-bdaf-4671-b9f6-a123d0bce608.jpg)
