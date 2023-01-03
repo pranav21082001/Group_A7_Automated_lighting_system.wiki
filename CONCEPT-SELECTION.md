@@ -9,7 +9,11 @@
 |4|Installation|8|
 |5|Maintanence|7|
 |6|Ease to use|8|
+
+
 **## 4.2 Pugh chart**
+
+
 |Objective|Weightage|Concept 1|Concept 2|Concept 3|Concept 4|
 |---------|---------|---------|---------|---------|---------|
 |Asethetic|4|Datum|-|--|+|
