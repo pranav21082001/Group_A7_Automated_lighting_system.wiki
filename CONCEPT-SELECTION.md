@@ -27,3 +27,5 @@
 |Total Score|||-8|-32|-16|
 
 **## 4.3 Selected Concept**
+
+![21b1b0d5-b2f9-47d5-93f8-b7ec8bb31f93](https://user-images.githubusercontent.com/120021998/209477609-62d4a144-542a-4194-83f6-396cd6b28674.jpg)
